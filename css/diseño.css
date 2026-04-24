@@ -1,0 +1,158 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background: #401902;
+    background: linear-gradient(0deg,rgba(64, 25, 2, 1) 0%, rgba(89, 54, 32, 1) 10%, rgba(123, 93, 73, 1) 21%, rgba(156, 131, 112, 1) 41%, rgba(195, 176, 158, 1) 65%, rgba(225, 209, 193, 1) 85%, rgba(242, 229, 213, 1) 100%);
+
+}
+.logo{
+    transition: 0.3s;
+}
+.logo:hover{
+    transform: scale(1.1);
+}
+nav{
+    display: flex;
+    gap: 30px;
+    font-size: 25px;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav a{
+    transition: 0.3s;
+}
+nav a:hover{
+    transform: scale(1.1);
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    transition: 0.3s;
+}
+a:hover{
+    transform: scale(1.1);
+}
+.hero{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 600px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-image: url(/img/foto1.webp);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: aliceblue;
+    font-size: 30px;
+    font-weight: bolder;
+}
+.hero button{
+    padding: 35px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 25px;
+    background-color: #F2A20C;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.hero button:hover{
+    transform: scale(1.1);
+}
+.inicio{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    background: #F2E5D5;
+    background: linear-gradient(90deg,rgba(242, 229, 213, 1) 35%, rgba(242, 162, 12, 1) 100%);
+    padding: 20px 30px;
+}
+.bene{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 10px;
+    border-radius: 20px;
+    
+}
+.ficio{
+    background-color: #F2E5D5;
+}
+.producto{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 450px;
+    padding: 30px;
+    background: #BF2517;
+    background: linear-gradient(90deg,rgba(191, 37, 23, 1) 0%, rgba(199, 56, 21, 1) 17%, rgba(242, 162, 12, 1) 100%);
+    color: #F2E5D5;
+}
+.img-coffe{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    transition: 0.3s;
+}
+.img-coffe:hover{
+    transform: scale(1.1);
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 350px;
+    background: linear-gradient(135deg, #3e2723, #6d4c41, #c8a165);
+    color: #F2E5D5;
+}
+.contact p{
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+.but-contact{
+    padding: 50px;
+}
+button{
+    padding: 15px;
+    font-size: 30px;
+    background-color: #BF2517;
+    color: #F2E5D5;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #F2E5D5;
+    transition: 0.3s;
+}
+button:hover{
+    transform: scale(1.1);
+}
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100px;
+    font-size: 15px;
+    background-color: black;
+    color: aliceblue;
+}
+footer a{
+    color: aliceblue;
+    
+}
